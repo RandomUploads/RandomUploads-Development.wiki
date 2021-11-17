@@ -1,0 +1,1 @@
+Welcome to the RandomUploads-Development wiki! Here I will post everything I develop, from Mac OS running on the raspberry Pi to Linux distros, discord bots, and more! If you'd like to join our server to submit code, apply to be a dev, get early access to things, or jus have a good time, the link is https://discord.gg/UGr8ADnpRU have a great day!
